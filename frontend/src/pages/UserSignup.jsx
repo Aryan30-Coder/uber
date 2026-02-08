@@ -35,6 +35,7 @@ const UserSignup = () => {
       navigate('/home')
       
     }
+    console.log(response.data);
 
     setEmail('')
     setFirstName('')
